@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "平凡群合法但投射维数为零，不能通过全部前提。",
+      "clause": "group",
+      "conclusion": "结论所用单同态的值域仍是这个群。",
+      "definitions": "群的乘法和逆元来自该群结构，整数群环由同一群定义。",
+      "dependencies": "有限表示保证群可数，选小宇宙代表不丢失同构类型。",
+      "hypotheses": "没有要求群有限、可解或给定特定生成元。",
+      "nonvacuity": "Thompson 群自身提供满足整组假设的实例。",
+      "quantifiers": "任意选一个群及其群结构，所有后续条件均针对它。",
+      "scope_and_credit": "第52版第21.140题署名 Witzel 和 Zaremsky，原始记录没有其他子题。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若允许零次幂则只剩平凡群，现有条件避免这一退化。",
+      "clause": "torsion",
+      "conclusion": "无挠性作为嵌入问题的前提被完整保留。",
+      "definitions": "某个正幂为单位元则该元素本身为单位元。",
+      "dependencies": "用自然数幂刻画有限阶只需要群律及单位元。",
+      "hypotheses": "明确要求幂次严格为正，保留单位元的例外。",
+      "nonvacuity": "区间上保序自同胚移动一点后同向严格移动，故无非平凡有限阶元。",
+      "quantifiers": "对每个群元素和每一个正整数幂次同时量化。",
+      "scope_and_credit": "Zaremsky 论文第一页说明已知例子满足无挠条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "只保留有限表示会丢失更高维的要求，此处另有自由分解。",
+      "clause": "presentation",
+      "conclusion": "两条件合用才能在各维得到同伦有限性。",
+      "definitions": "有限生成元及有限关系构成有限二维骨架对应的条件。",
+      "dependencies": "Fournier-Facio 和 Zaremsky 的引理二点一可逐个维数应用。",
+      "hypotheses": "有限表示与逐维有限的同调条件共同使用。",
+      "nonvacuity": "文献的二生成元二关系表示直接给出有限表示的例子。",
+      "quantifiers": "每个输入群都必须有某个有限表示，不要求统一关系数。",
+      "scope_and_credit": "该引理提供同调到同伦的推理，未单独解决原题的嵌入问题。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零秩在类型中允许，零像是投射模，不能绕过后面的非投射条件。",
+      "clause": "resolution",
+      "conclusion": "平凡整数模有逐维有限的自由分解，给出全部同调有限性。",
+      "definitions": "整数群环上有限指标的函数模为有限秩自由模，增广映射将各群元送至一。",
+      "dependencies": "增广满射由整数常数项给出，起始自由群环模的秩为一。",
+      "hypotheses": "首映射像等于增广核，后继映射像逐项等于前一核。",
+      "nonvacuity": "有限骨架分类空间的万有覆盖胞腔链复形可给出这种分解。",
+      "quantifiers": "存在自然数秩序列和逐维线性映射，正合性对每一维成立。",
+      "scope_and_credit": "与 Higman 绳索技巧论文引言中的逐维有限条件一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡群的增广核为零，零模投射，不能误入问题。",
+      "clause": "first",
+      "conclusion": "该像若投射就有长度至多一的投射分解，须排除。",
+      "definitions": "首映射像即整数增广理想，是平凡整数模的第一阶关系模。",
+      "dependencies": "整数上同调维数就是平凡整数模在整数群环上的投射维数。",
+      "hypotheses": "首映射为左模线性，增广的零纤维给出它的像。",
+      "nonvacuity": "含任意大秩自由阿贝尔子群的例子不可能有维数至多一。",
+      "quantifiers": "第一个非投射条件针对同一分解中首映射的整个像。",
+      "scope_and_credit": "这一步处理最低维的边界，高阶情形由下一条件补全。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "起始索引零对应第二阶关系模，与增广理想合起来没有跳级。",
+      "clause": "higher",
+      "conclusion": "若投射维数有限，维数转移使足够高的核投射。反向可从任一投射核截断。",
+      "definitions": "零号边界的像是首映射的核，后面各级用相同正合等式衔接。",
+      "dependencies": "依赖投射分解的维数转移以及子群限制下维数不增。",
+      "hypotheses": "同一条自由分解中所有后继关系模一起受约束。",
+      "nonvacuity": "Thompson 群包含任意高秩自由阿贝尔群，上同调维数因而无上界。",
+      "quantifiers": "对每个自然数索引检查边界映射的像均不投射。",
+      "scope_and_credit": "这里用整数系数，未将原问题弱化为有理系数情形。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "未要求有限指数或真子群，恒等同态在自比较时可用。",
+      "clause": "copy",
+      "conclusion": "单同态的定义域与其像同构，恰好给出指定群的同构副本。",
+      "definitions": "关系要求第二个生成元分别与两个指定词交换，两词末尾逆幂依次为二和三。",
+      "dependencies": "Corwin 等论文第一页首个展示式逐字对应两个交换关系。",
+      "hypotheses": "函数单射排除了只获得商群像的可能性。",
+      "nonvacuity": "Brown 与 Geoghegan 的例子同时满足前提且含有自身。",
+      "quantifiers": "每个满足前提的群分别存在一个从固定表示群出发的同态。",
+      "scope_and_credit": "Golan 定理 C 研究已在该群中的极大子群，不能替代本题的普遍嵌入。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c385e03212e930a3f6eb1ac3857e538b552747203a4dbc553cafc469bb41abc0",
+  "repository": "lean4human/L4H-20261217-103832-1B97-ThompsonFEmbeddingInfiniteDimension",
+  "reviewer_operation": "site-review-YbI73HxqB5U_NMSm8CFvIWs2xFR0bUFB3EKUE8jhKGw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对固定记录首行完整问句。源中只给一个无挠群，要求它有逐维有限的分类空间及无限整数上同调维数，再问指定群能否嵌入。有限表示和逐维有限自由分解合用，增广核及各高阶核都不投射恰好排除任何有限投射维数。没有设置有限指数条件。",
+  "source_digest": "14f16360af2bc5f1f1098e2d3d632460843f523b4862d0fe13962587bb222247",
+  "target_id": "proposition"
+}
