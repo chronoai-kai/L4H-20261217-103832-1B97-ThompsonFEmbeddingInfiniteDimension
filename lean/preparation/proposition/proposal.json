@@ -1,0 +1,112 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let G be",
+      "id": "group",
+      "lean_fragment": "∀ (G : Type) [Group G]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "torsion-free",
+      "id": "torsion",
+      "lean_fragment": "0 < n → g ^ n = 1 → g = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "type $F_\\infty$",
+      "id": "presentation",
+      "lean_fragment": "Group.IsFinitelyPresented G",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "type $F_\\infty$",
+      "id": "resolution",
+      "lean_fragment": "∃ r : ℕ → ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinite cohomological dimension",
+      "id": "first",
+      "lean_fragment": "¬ Module.Projective R (LinearMap.range b)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinite cohomological dimension",
+      "id": "higher",
+      "lean_fragment": "∀ n : ℕ, ¬ Module.Projective R (LinearMap.range (d n))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "contain a copy of Thompson's group F",
+      "id": "copy",
+      "lean_fragment": "∃ f : ThompsonF →* G, Function.Injective f",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2a182294969cf0510ec493b395488f3a8c70d6b2",
+  "reading": {
+    "en": {
+      "contribution": "An answer would tell us whether the first example of a group with these three properties must occur inside every such group.",
+      "credit": "S. Witzel and M. C. B. Zaremsky posed the question in the Kourovka Notebook. Brown and Geoghegan established the finiteness property for Thompson’s group itself.",
+      "motivation": "Thompson’s group F contains free abelian subgroups of arbitrarily high finite rank, yet its classifying space can have finitely many cells in every dimension. Does every torsion-free group with these finiteness and dimension properties contain F?",
+      "statement": "Must every torsion-free group of type $F_\\infty$ and infinite integral cohomological dimension contain a subgroup isomorphic to Thompson’s group $F$?",
+      "title": "Must a torsion-free group of infinite cohomological dimension contain Thompson’s group F if it has a classifying space with finite skeleta?"
+    },
+    "zh": {
+      "contribution": "Thompson 群是最早满足这三个条件的例子。这个问题问它是否出现在每一个这样的群中。",
+      "credit": "S. Witzel 与 M. C. B. Zaremsky 在《考罗夫卡笔记》中提出此问。Brown 和 Geoghegan 证明了 Thompson 群本身具有所需的有限性性质。",
+      "motivation": "Thompson 群 F 含有任意高有限秩的自由阿贝尔子群，却能有一个每一维都只有有限多个胞腔的分类空间。无挠群具有同样的有限性与维数性质时，一定含有 F 吗？",
+      "statement": "每个无挠、具有 $F_\\infty$ 性质且整数上同调维数无限的群，都含有一个与 Thompson 群 $F$ 同构的子群吗？",
+      "title": "上同调维数无限的无挠群若有各维骨架都有限的分类空间，是否必含 Thompson 群 F？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-103832-1B97-ThompsonFEmbeddingInfiniteDimension",
+  "review_scope": {
+    "boundary_cases": "A trivial or free group of finite rank has finite cohomological dimension and is excluded. A resolution may continue indefinitely even in finite dimension, so the conditions test projectivity of every positive syzygy. There is no normality or finite-index requirement on the image.",
+    "correspondence": {
+      "conclusion": "Must every torsion-free group of type $F_\\infty$ and infinite integral cohomological dimension contain a subgroup isomorphic to Thompson’s group $F$?",
+      "correspondence": "A projective image would give a finite projective resolution by truncation. Conversely, if the trivial module has projective dimension at most n, dimension shifting identifies Ext in degree one from its syzygy of order n+1 with Ext in degree n+2 from the trivial module. This vanishes for all coefficient modules. The syzygy would be projective. Testing the augmentation ideal and all successive images for nonprojectivity therefore gives infinite integral cohomological dimension. The commutator relators give the cited presentation of F. An injective homomorphism identifies F with its image.",
+      "definitions": "The augmentation of the integral group ring R sends each group element to one. Its kernel, the augmentation ideal, is the image of b and is the first syzygy tested. The images of d at indices zero, one and so on are the remaining syzygies. Exactness at C zero means that d at zero maps onto the kernel of b. At every higher degree the image equals the preceding kernel. Each C is a free left module of finite rank.",
+      "hypotheses": "Type $F_\\infty$ means that the group admits a classifying space with finitely many cells in each dimension. Cohomological dimension is taken over the integers. No condition is imposed on the index of the subgroup.",
+      "reviewer": "site-review-YbI73HxqB5U_NMSm8CFvIWs2xFR0bUFB3EKUE8jhKGw",
+      "scope": "Finite presentation and this degreewise finiteness give type F infinity by Lemma 2.1 applied at every finite degree. Conversely a classifying space with finite skeleta can be taken with one vertex by collapsing a maximal tree. Its universal cover gives the required augmented resolution and the finite two-skeleton gives a finite presentation.",
+      "source_statement": "Let G be a torsion-free group of type $F_\\infty$ of infinite cohomological dimension. Must G contain a copy of Thompson's group F?"
+    },
+    "dependencies": "Mathlib group presentations, finitely presented groups, the integral monoid algebra, linear maps, their ranges and kernels, and projective modules.",
+    "domains": "All groups of type F infinity that are torsion-free and have infinite integral cohomological dimension. All homomorphisms from the specified two-generator group are allowed.",
+    "nonvacuity": "Thompson’s group F itself meets the hypotheses by Brown and Geoghegan and the existence of free abelian subgroups of arbitrarily high rank. Its identity homomorphism is injective.",
+    "preparer": "site-publication-2a182294969cf0510ec493b395488f3a8c70d6b2",
+    "reviewer": "site-review-YbI73HxqB5U_NMSm8CFvIWs2xFR0bUFB3EKUE8jhKGw",
+    "source_sha256": "14f16360af2bc5f1f1098e2d3d632460843f523b4862d0fe13962587bb222247",
+    "target_digest": "c11ff1ffb820e930548323bd9fd1d12dcd57f7ef1c2144406075fb8fd28287e5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "S. Witzel",
+      "M. C. B. Zaremsky"
+    ],
+    "locator": "Kourovka Notebook Problem 21.140, canonical problem record, line 1, statement.text, version 1",
+    "path": "README.md",
+    "prior_credit": "S. Witzel and M. C. B. Zaremsky posed the question in the Kourovka Notebook. Brown and Geoghegan established the finiteness property for Thompson’s group itself.",
+    "revision": "2a182294969cf0510ec493b395488f3a8c70d6b2",
+    "sha256": "14f16360af2bc5f1f1098e2d3d632460843f523b4862d0fe13962587bb222247"
+  },
+  "source_digest": "14f16360af2bc5f1f1098e2d3d632460843f523b4862d0fe13962587bb222247",
+  "sources": {
+    "README.md": {
+      "sha256": "14f16360af2bc5f1f1098e2d3d632460843f523b4862d0fe13962587bb222247"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.Module.Projective\nimport Mathlib.Algebra.MonoidAlgebra.Basic\nimport Mathlib.GroupTheory.FinitelyPresentedGroup\nimport Mathlib.GroupTheory.PresentedGroup\n\ndef thompsonRelations : Set (FreeGroup Bool) :=\n  let x : FreeGroup Bool := FreeGroup.of false\n  let y : FreeGroup Bool := FreeGroup.of true\n  let comm := fun u v : FreeGroup Bool => u * v * u⁻¹ * v⁻¹\n  {comm y (x * y * (x ^ 2)⁻¹), comm y (x ^ 2 * y * (x ^ 3)⁻¹)}\n\nabbrev ThompsonF := PresentedGroup thompsonRelations\n\nabbrev integralGroupRing (G : Type) [Group G] := MonoidAlgebra ℤ G\n\ndef hasInfiniteResolution (G : Type) [Group G] : Prop :=\n  let R := integralGroupRing G\n  let aug := MonoidAlgebra.lift ℤ ℤ G (1 : G →* ℤ)\n  ∃ r : ℕ → ℕ,\n    let C := fun n : ℕ => Fin (r n) → R\n    ∃ (b : C 0 →ₗ[R] R) (d : ∀ n : ℕ, C (n + 1) →ₗ[R] C n),\n      (∀ x : R, x ∈ LinearMap.range b ↔ aug x = 0) ∧\n      LinearMap.range (d 0) = LinearMap.ker b ∧\n      (∀ n : ℕ, LinearMap.range (d (n + 1)) = LinearMap.ker (d n)) ∧\n      (¬ Module.Projective R (LinearMap.range b)) ∧\n      (∀ n : ℕ, ¬ Module.Projective R (LinearMap.range (d n)))\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type) [Group G],\n    (∀ g : G, ∀ n : ℕ, 0 < n → g ^ n = 1 → g = 1) →\n    Group.IsFinitelyPresented G → hasInfiniteResolution G →\n    ∃ f : ThompsonF →* G, Function.Injective f",
+    "state": "preparing",
+    "target_digest": "c11ff1ffb820e930548323bd9fd1d12dcd57f7ef1c2144406075fb8fd28287e5"
+  },
+  "target_id": "proposition"
+}
