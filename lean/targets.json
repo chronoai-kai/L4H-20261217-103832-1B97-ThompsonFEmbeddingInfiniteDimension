@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-103832-1B97-ThompsonFEmbeddingInfiniteDimension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c11ff1ffb820e930548323bd9fd1d12dcd57f7ef1c2144406075fb8fd28287e5",
+      "source": {
+        "revision": "2a182294969cf0510ec493b395488f3a8c70d6b2",
+        "path": "README.md",
+        "sha256": "14f16360af2bc5f1f1098e2d3d632460843f523b4862d0fe13962587bb222247",
+        "authors": [
+          "S. Witzel",
+          "M. C. B. Zaremsky"
+        ],
+        "locator": "Kourovka Notebook Problem 21.140, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "S. Witzel and M. C. B. Zaremsky posed the question in the Kourovka Notebook. Brown and Geoghegan established the finiteness property for Thompson’s group itself."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must every torsion-free group of type $F_\\infty$ and infinite integral cohomological dimension contain a subgroup isomorphic to Thompson’s group $F$?",
+          "title": "Must a torsion-free group of infinite cohomological dimension contain Thompson’s group F if it has a classifying space with finite skeleta?",
+          "value": "An answer would tell us whether the first example of a group with these three properties must occur inside every such group."
+        },
+        "zh": {
+          "statement": "每个无挠、具有 $F_\\infty$ 性质且整数上同调维数无限的群，都含有一个与 Thompson 群 $F$ 同构的子群吗？",
+          "title": "上同调维数无限的无挠群若有各维骨架都有限的分类空间，是否必含 Thompson 群 F？",
+          "value": "Thompson 群是最早满足这三个条件的例子。这个问题问它是否出现在每一个这样的群中。"
+        }
+      }
+    }
+  }
 }
